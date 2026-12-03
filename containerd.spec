@@ -14,10 +14,11 @@
 #define beta 0
 
 Name: containerd
-Version:	2.4.2
-Release:	%{?beta:0.%{beta}.}2
+Version:	2.4.3
+Release:	%{?beta:0.%{beta}.}1
 Summary: An industry-standard container runtime
 License: ASL 2.0
+Group: System/Servers
 URL: https://containerd.io
 Source0: https://github.com/containerd/containerd/archive/v%{version}%{?beta:-%{beta}}/containerd-%{version}%{?beta:-%{beta}}.tar.gz
 Source1: containerd.service
